@@ -6,7 +6,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Calotype · 先存原片，再显影的 iPhone 相机</title>
-  <meta name="description" content="Calotype 是一款 iPhone 相机：用 Apple ProRAW 拍摄，先把原片存好，再在手机上显影成照片。TestFlight 公测中。">
+  <meta name="description" content="Calotype 是一款 iPhone RAW 相机，在手机上把 RAW 原片显影成自然色彩的照片。现已在 App Store 上架。">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f3eee6" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#15100d" media="(prefers-color-scheme: dark)">
@@ -24,7 +24,7 @@
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:url" content="https://calotype.lfkdsk.org/">
   <meta property="og:title" content="Calotype · 先存原片，再显影">
-  <meta property="og:description" content="用 Apple ProRAW 拍摄、在 iPhone 上显影的相机。TestFlight 公测中。">
+  <meta property="og:description" content="在 iPhone 上拍摄并显影 RAW 原片的相机。现已在 App Store 上架。">
   <meta property="og:image" content="https://calotype.lfkdsk.org/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -52,12 +52,12 @@
   <main id="main">
     <div class="wrap hero">
       <div>
-        <p class="eyebrow">iPhone 相机 · TestFlight 公测</p>
+        <p class="eyebrow">iPhone RAW 相机</p>
         <h1>先存原片，<br>再显影。</h1>
-        <p class="lead">Calotype 是一款 iPhone 相机。它用 Apple ProRAW 拍摄，先把原片完整存好，再在手机上把它显影成照片，存进系统相册。</p>
+        <p class="lead">Calotype 是一款 iPhone 相机。它用 RAW 拍摄，先把原片完整存好，再在手机上把它显影成照片，存进系统相册。</p>
         <div class="cta-row">
-          <a class="cta" href="https://testflight.apple.com/join/3yMsYRav">加入 TestFlight 公测 <span class="arrow" aria-hidden="true">↗</span></a>
-          <p class="cta-note">测试版，通过 Apple 的 TestFlight 安装。需要 iOS 17 或更高、支持 Apple ProRAW 的 iPhone Pro 机型。</p>
+          <a class="cta" href="https://apps.apple.com/us/app/calotype-natural-colour/id6830007257">在 App Store 下载 <span class="arrow" aria-hidden="true">↗</span></a>
+          <p class="cta-note">需要 iOS 17 或更高版本。</p>
         </div>
       </div>
 
@@ -92,7 +92,7 @@
       <p class="section-label"><b>01</b>是什么</p>
       <div class="prose">
         <h2 id="what-title">拍摄和显影，分成两步</h2>
-        <p>按下快门时，Calotype 先把 Apple ProRAW 原片写进 App，然后才开始显影：把原片处理成可以直接看、直接分享的照片（HEIF 或 JPEG），存进系统相册。</p>
+        <p>按下快门时，Calotype 先把 RAW 原片写进 App，然后才开始显影：把原片处理成可以直接看、直接分享的照片（HEIF 或 JPEG），存进系统相册。</p>
         <p>原片一直留在 App 里。万一显影没有成功，可以在 App 的相册里从原片重新显影。</p>
         <p class="aside-note">名字取自 William Henry Fox Talbot 在 1841 年取得专利的卡罗式摄影法（calotype）：先在纸上得到一张负片，再由它印出正片。</p>
       </div>
@@ -109,7 +109,7 @@
           </li>
           <li>
             <h3>拍摄</h3>
-            <p>按下快门，ProRAW 原片先保存到 App 里。</p>
+            <p>按下快门，RAW 原片先保存到 App 里。</p>
           </li>
           <li>
             <h3>显影</h3>
@@ -117,7 +117,7 @@
           </li>
           <li>
             <h3>入册</h3>
-            <p>成片存入系统相册，格式可选 HEIF、JPEG 或两者都要；也可以在设置里选择把 ProRAW 原片一起存进去。</p>
+            <p>成片存入系统相册，格式可选 HEIF、JPEG 或两者都要；也可以在设置里选择把 RAW 原片一起存进去。</p>
           </li>
         </ol>
       </div>
@@ -130,7 +130,7 @@
         <dl class="notes">
           <div>
             <dt>RAW 显影</dt>
-            <dd>每张成片都从 ProRAW 原片显影而来。原片留在 App 里，需要时可以回到起点。</dd>
+            <dd>每张成片都从 RAW 原片显影而来。原片留在 App 里，需要时可以回到起点。</dd>
           </div>
           <div>
             <dt>后台处理</dt>
@@ -168,14 +168,13 @@
       <div>
         <h2 id="req-title">需要什么</h2>
         <dl class="specs">
-          <div><dt>设备</dt><dd>支持 Apple ProRAW 的 iPhone Pro 机型（仅限 iPhone）</dd></div>
+          <div><dt>设备</dt><dd>仅限 iPhone。支持 Apple ProRAW 的机型拍摄 ProRAW；其他 iPhone 在摄像头支持时拍摄 Bayer RAW。</dd></div>
           <div><dt>系统</dt><dd>iOS 17 或更高</dd></div>
-          <div><dt>安装</dt><dd>先在 iPhone 上安装 Apple 的 TestFlight App，再打开下面的公测链接</dd></div>
+          <div><dt>参与测试</dt><dd><a href="https://testflight.apple.com/join/3yMsYRav">加入 TestFlight 公测</a></dd></div>
           <div><dt>网络</dt><dd>不需要。App 不联网，详见<a href="privacy.html">隐私说明</a></dd></div>
-          <div><dt>状态</dt><dd>公测版本，功能和界面还在调整，欢迎反馈问题</dd></div>
-        </dl>
+                  </dl>
         <div class="cta-row closing">
-          <a class="cta" href="https://testflight.apple.com/join/3yMsYRav">加入 TestFlight 公测 <span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="cta" href="https://apps.apple.com/us/app/calotype-natural-colour/id6830007257">在 App Store 下载 <span class="arrow" aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
